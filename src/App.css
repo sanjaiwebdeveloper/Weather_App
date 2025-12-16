@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #2f3640;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 450px;
+    padding: 20px;
+    background-color: #ffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0,0,0.1);
+    padding: 30px;
+}
+.input-container{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    border: 2px solid #70e6f3;
+    border-radius: 10px;
+    overflow: hidden;
+    
+}
+.city-input{
+    flex: 1;
+    height: 25px;
+    border: none;
+    font-size: 15px;
+    padding: 10px;
+}
+.search-icon img{
+   
+    width: 40px;
+    height: 40px;
+    padding: 10px;
+}
+.image{
+    text-align: center;
+    padding: 10px;
+    height: 100px;
+    margin-bottom: 40px;
+    
+}
+.image img{
+    width: 150px;
+    height: 110px;
+    padding: 10px;
+   
+}
+.temp,.location,.country{
+    margin-top: 5px;
+    text-transform: uppercase;
+    color: #333;
+    font-size: 25px;
+    text-align: center;
+    
+}
+.temp{
+    font-weight: 700;
+    margin-top: 15px;
+}
+.location{
+    color: #ffbc00;
+    font-size: 32px;
+}
+.country{
+    font-size: 18px;
+    color: #888;
+    font-weight: 500;
+}
+.card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+    text-align: center;
+}
+.card div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+
+}
+.card div span{
+    font-size: 15px;
+}
+.card div span:nth-child(2){
+    font-size:20px;
+}
+.data-container{
+    display: flex;
+    justify-content: space-between;
+}
+.element{
+    text-align: center;
+}
+.icon{
+    height: 70px;
+    width: 100px;
+}
+.text{
+    font-size: 15px;
+    color: #888;
+}
+.copyright{
+    text-align: center;
+    text-transform: capitalize;
+    padding-top: 10px;
+    color: #888;
+}
+.copyright span{
+    color: #333;
+}
